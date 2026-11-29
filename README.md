@@ -1,10 +1,10 @@
-# 🤖 MoodDetector
+# MoodDetector V1
 
 A small AI-powered Python project that analyzes English text and detects the emotion expressed in it.
 
 The model runs locally using PyTorch and Hugging Face Transformers.
 
-## ✨ Features
+## Features
 
 - Detects emotions from English text
 - Shows the most likely emotion and confidence score
@@ -13,7 +13,7 @@ The model runs locally using PyTorch and Hugging Face Transformers.
 - Supports analyzing multiple texts in one session
 - Runs the AI model locally
 
-## 🧠 Detected Emotions
+## Detected Emotions
 
 - 😊 Joy
 - 😢 Sadness
@@ -23,14 +23,14 @@ The model runs locally using PyTorch and Hugging Face Transformers.
 - 🤢 Disgust
 - 😐 Neutral
 
-## 🛠️ Technologies
+## Technologies
 
 - Python
 - PyTorch
 - Hugging Face Transformers
 - python-dotenv
 
-## 🤖 Model
+## Model
 
 This project uses the Hugging Face model:
 
@@ -38,7 +38,7 @@ This project uses the Hugging Face model:
 
 The model classifies English text into seven different emotion categories.
 
-## 🚀 Setup
+## Setup
 
 Clone the repository and create a virtual environment:
 
@@ -66,7 +66,7 @@ python main.py
 
 The model will be downloaded automatically the first time the application is started.
 
-## 💻 Example
+## Example
 
 ```text
 MOOD DETECTOR 🤖
@@ -87,7 +87,7 @@ Other possibilities:
 😨 fear: 0.1%
 ```
 
-## 🔒 Environment Variables
+## Environment Variables
 
 A Hugging Face token can optionally be stored in a `.env` file:
 
@@ -97,7 +97,7 @@ HF_TOKEN=your_token_here
 
 The `.env` file is excluded from Git and should never be committed.
 
-## 🌱 Future Improvements
+## Future Improvements
 
 - Graphical user interface
 - Visual emotion bars
